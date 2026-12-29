@@ -5,12 +5,12 @@ function t(t,i,e){return Math.max(t,Math.min(i,e))}var i=class{isRunning=!1;valu
 // Take over the page: Graphy's own header, footer, pop-ups and styles are switched off here only
 const ROOT=document.getElementById('ecna');if(!ROOT||window.__ecna)return;window.__ecna=1;
 const OURS='cur,fly,veil,ghost,hov,open,toast'.split(',');
-const ours=n=>n.id==='app'||n.nodeName==='DIALOG'||n.nodeName==='SCRIPT'||OURS.some(c=>n.classList.contains(c));
+const ours=n=>n.id==='app'||n.classList.contains('yogya-footer')||n.nodeName==='DIALOG'||n.nodeName==='SCRIPT'||OURS.some(c=>n.classList.contains(c));
 const shell=document.createElement('div');shell.innerHTML=`<div class="open" aria-hidden="true"></div><div id="app"><a class="sr skip" href="#main">Skip to content</a><a class="tick" href="#workshops" aria-label="The most awaited online workshops are here! Browse workshops"></a><header class="hdr" id="hdr"></header><main id="main" tabindex="-1"></main><footer class="foot on-berry" id="foot"></footer><div class="fl"></div><div class="bar" role="region" aria-label="Book this workshop"></div></div><div class="toast" role="status"></div>`;
 const off=n=>{if(n.nodeType===1&&!ours(n))n.setAttribute('data-gx-off','')};
 const css=n=>{if((n.nodeName==='LINK'&&/stylesheet/.test(n.rel)||n.nodeName==='STYLE')&&!n.hasAttribute('data-ecna'))n.media='not all'};
 const strip=()=>document.querySelectorAll('link[rel~=stylesheet],style').forEach(css);
-strip();[...shell.childNodes].forEach(n=>document.body.append(n));[...document.body.children].forEach(off);
+strip();[...shell.childNodes].forEach(n=>document.body.append(n));const gf=document.querySelector('.yogya-footer');if(gf)document.getElementById('app').after(gf);[...document.body.children].forEach(off);
 document.body.removeAttribute('style');
 new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType!==1)return;css(n);if(m.target===document.body)off(n)}))).observe(document.documentElement,{childList:true,subtree:true});
 // Lucide icons (ISC) and the WhatsApp mark (Simple Icons)
