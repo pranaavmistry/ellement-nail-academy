@@ -1,5 +1,5 @@
 // All text and prices for the prototype. Text in [brackets] is a placeholder waiting for the Academy.
-const WA='https://wa.me/918879192901',PHONE='+91 88791 92901',MAIL='Academy@ellementco.com';
+const WA='https://wa.me/918879192901',WAC='https://chat.whatsapp.com/EZrcta3ouAF263Qu4BVMDT',PHONE='+91 88791 92901',MAIL='Academy@ellementco.com';
 const PB='[Approved policy copy goes here. Include the conditions, time limits and how the Academy confirms the outcome.]';
 const WORKSHOPS=[
  {id:'diy-nail-art',look:'art4',pouch:'kit1',name:'DIY nail art workshop',tag:'Beginner friendly',kit:2100,no:999,img:'diy',alt:'Painting a small daisy on a pale blue nail',more:['brushes','lamp','laptop'],kitImg:'kit1',next:['nail-anatomy','press-ons'],
