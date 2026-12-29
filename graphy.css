@@ -365,3 +365,5 @@ dialog.wide16{width:min(calc(100% - 32px),880px)}.fbox{display:grid;place-items:
 .yogya-footer{text-align:center;font-size:14px;padding:8px 20px 28px}.has-bar .yogya-footer{padding-bottom:110px}.has-bar .foot{margin-bottom:12px!important}
 .gxl{display:grid;gap:20px;justify-items:start;align-content:center}
 .fv video{object-position:50% 30%}
+
+.js [data-im]>.im{transition-duration:.45s}
